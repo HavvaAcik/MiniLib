@@ -1,0 +1,29 @@
+﻿@model IEnumerable<MiniLib.Models.Book>
+
+<h2 class="mb-3">Kitaplar</h2>
+
+<a asp-action="Create" class="btn btn-primary mb-3">
+    ➕ Yeni Kitap Ekle
+</a>
+
+<table class="table table-striped table-bordered">
+    <thead class="table-dark">
+        <tr>
+            <th>Başlık</th>
+            <th>Yazar</th>
+            <th>Kategori</th>
+            <th>Yıl</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var book in Model)
+        {
+            <tr>
+                <td>@book.Title</td>
+                <td>@book.Author?.Name</td>
+                <td>@book.Category?.Name</td>
+                <td>@book.PublicationYear</td>
+            </tr>
+        }
+    </tbody>
+</table>

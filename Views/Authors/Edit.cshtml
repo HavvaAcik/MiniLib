@@ -1,0 +1,28 @@
+﻿@model MiniLib.Models.Author
+
+<h2>Yazar Düzenle</h2>
+
+<form asp-action="Edit" method="post">
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        <label>Ad</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label>Doğum Yılı</label>
+        <input asp-for="BirthYear" />
+    </div>
+
+    <div>
+        <label>Biyografi</label>
+        <textarea asp-for="Biography"></textarea>
+    </div>
+
+    <button type="submit">Güncelle</button>
+</form>
+
+<a asp-action="Index">Listeye Dön</a>

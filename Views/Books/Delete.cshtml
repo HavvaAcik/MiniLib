@@ -1,0 +1,16 @@
+﻿@model MiniLib.Models.Book
+
+<h2>Kitap Sil</h2>
+
+<p>
+    <strong>@Model.Title</strong> <br />
+    Yazar: @Model.Author.Name <br />
+    Kategori: @Model.Category.Name
+</p>
+
+<form asp-action="Delete" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+    <button type="submit">Sil</button>
+    <a asp-action="Index">İptal</a>
+</form>

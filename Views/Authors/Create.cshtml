@@ -1,0 +1,30 @@
+﻿@model MiniLib.Models.Author
+
+<h2>✍️ Yeni Yazar Ekle</h2>
+
+<form asp-action="Create" method="post" class="mt-4">
+
+    @Html.AntiForgeryToken()
+
+    <div class="mb-3">
+        <label class="form-label">Ad</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Doğum Yılı</label>
+        <input asp-for="BirthYear" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Biyografi</label>
+        <textarea asp-for="Biography" class="form-control"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-success">
+        💾 Kaydet
+    </button>
+    <a asp-action="Index" class="btn btn-secondary">
+        ↩ Geri
+    </a>
+</form>

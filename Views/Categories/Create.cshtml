@@ -1,0 +1,22 @@
+﻿@model MiniLib.Models.Category
+
+<h2>Yeni Kategori Ekle</h2>
+
+<form asp-action="Create" method="post" class="mt-4">
+
+    @Html.AntiForgeryToken()
+
+    <div class="mb-3">
+        <label class="form-label">Kategori Adı</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Açıklama</label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-success">Kaydet</button>
+    <a asp-action="Index" class="btn btn-secondary">Geri</a>
+
+</form>

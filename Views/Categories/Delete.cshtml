@@ -1,0 +1,10 @@
+﻿@model MiniLib.Models.Category
+
+<h2>Silme Onayı</h2>
+
+<p><b>@Model.Name</b> silinsin mi?</p>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit">Sil</button>
+</form>

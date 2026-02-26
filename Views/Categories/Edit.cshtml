@@ -1,0 +1,19 @@
+﻿@model MiniLib.Models.Category
+
+<h2>Kategori Düzenle</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        <label>Ad</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label>Açıklama</label>
+        <input asp-for="Description" />
+    </div>
+
+    <button type="submit">Güncelle</button>
+</form>

@@ -1,0 +1,16 @@
+﻿@model MiniLib.Models.Author
+
+<h2>Yazar Sil</h2>
+
+<p>
+    <strong>@Model.Name</strong> adlı yazarı silmek istiyor musun?
+</p>
+
+<form asp-action="Delete" method="post">
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" asp-for="Id" />
+
+    <button type="submit">Sil</button>
+    <a asp-action="Index">İptal</a>
+</form>
