@@ -1,33 +1,20 @@
 ﻿@model MiniLib.Models.Book
 
-<h2>Kitap Düzenle</h2>
+<h2>📕 Kitap Düzenle</h2>
 
-<form asp-action="Edit" method="post">
-    @Html.AntiForgeryToken()
+<form asp-action="Edit" method="post" enctype="multipart/form-data">
 
     <input type="hidden" asp-for="Id" />
 
-    <div>
+    <div class="mb-3">
         <label>Kitap Adı</label>
-        <input asp-for="Title" />
+        <input asp-for="Title" class="form-control" />
     </div>
 
-    <div>
-        <label>Yazar</label>
-        <select asp-for="AuthorId" asp-items="ViewBag.AuthorId"></select>
+    <div class="mb-3">
+        <label>Yeni Kapak Fotoğrafı</label>
+        <input type="file" name="NewCoverImage" class="form-control" />
     </div>
 
-    <div>
-        <label>Kategori</label>
-        <select asp-for="CategoryId" asp-items="ViewBag.CategoryId"></select>
-    </div>
-
-    <div>
-        <label>Yayın Yılı</label>
-        <input asp-for="PublicationYear" />
-    </div>
-
-    <button type="submit">Güncelle</button>
+    <button type="submit" class="btn btn-primary">Güncelle</button>
 </form>
-
-<a asp-action="Index">Listeye Dön</a>

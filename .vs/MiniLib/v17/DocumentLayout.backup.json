@@ -3,28 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\acikh\\source\\repos\\MiniLib\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\areas\\identity\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:areas\\identity\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:views\\books\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:views\\books\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\views\\authors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:views\\authors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\views\\authors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|solutionrelative:views\\authors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3EAE8D9C-5A07-4BFE-86F8-9BE24BFB3197}|MiniLib.csproj|c:\\users\\acikh\\source\\repos\\minilib\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -43,93 +67,167 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Categories\\Create.cshtml",
-              "RelativeDocumentMoniker": "Views\\Categories\\Create.cshtml",
-              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Categories\\Create.cshtml*",
-              "RelativeToolTip": "Views\\Categories\\Create.cshtml*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA0AAAAAAAAAA==",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Areas\\Identity\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Areas\\Identity\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-26T08:57:38.423Z",
+              "WhenOpened": "2026-02-27T08:52:35.546Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T08:51:33.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T08:51:01.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Books\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Books\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Books\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Books\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T08:37:44.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAwFsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-27T08:35:48.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T09:00:19.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T08:57:38.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Books\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Books\\Index.cshtml",
-              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Books\\Index.cshtml*",
-              "RelativeToolTip": "Views\\Books\\Index.cshtml*",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCgAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-02-26T08:57:26.923Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Books\\Create.cshtml",
               "RelativeDocumentMoniker": "Views\\Books\\Create.cshtml",
-              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Books\\Create.cshtml*",
-              "RelativeToolTip": "Views\\Books\\Create.cshtml*",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAACkAAAA0AAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Books\\Create.cshtml",
+              "RelativeToolTip": "Views\\Books\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-02-26T08:56:59.148Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Authors\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Authors\\Index.cshtml",
-              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Authors\\Index.cshtml*",
-              "RelativeToolTip": "Views\\Authors\\Index.cshtml*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Views\\Authors\\Index.cshtml",
+              "RelativeToolTip": "Views\\Authors\\Index.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-02-26T08:56:46.081Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T08:56:46.081Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "Book.cs",
               "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Models\\Book.cs",
               "RelativeDocumentMoniker": "Models\\Book.cs",
-              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Models\\Book.cs*",
-              "RelativeToolTip": "Models\\Book.cs*",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Models\\Book.cs",
+              "RelativeToolTip": "Models\\Book.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-26T08:55:50.192Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "BooksController.cs",
               "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Controllers\\BooksController.cs",
               "RelativeDocumentMoniker": "Controllers\\BooksController.cs",
-              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Controllers\\BooksController.cs*",
-              "RelativeToolTip": "Controllers\\BooksController.cs*",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAG4AAAAJAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "Controllers\\BooksController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAwH4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-26T08:54:42.631Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "AuthorsController.cs",
               "DocumentMoniker": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Controllers\\AuthorsController.cs",
               "RelativeDocumentMoniker": "Controllers\\AuthorsController.cs",
-              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Controllers\\AuthorsController.cs*",
-              "RelativeToolTip": "Controllers\\AuthorsController.cs*",
+              "ToolTip": "C:\\Users\\acikh\\source\\repos\\MiniLib\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "Controllers\\AuthorsController.cs",
               "ViewState": "AgIAAFEAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-26T08:54:13.534Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-26T08:54:13.534Z"
             }
           ]
         }

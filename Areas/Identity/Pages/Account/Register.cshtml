@@ -1,0 +1,39 @@
+﻿@page
+@model RegisterModel
+@{
+    ViewData["Title"] = "Kayıt Ol";
+}
+
+<h2 class="text-center mb-4">Kayıt Ol</h2>
+
+<form asp-route-returnUrl="@Model.ReturnUrl" method="post"
+      class="col-md-6 mx-auto card p-4 shadow">
+
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="Input.Email" class="form-label">E‑posta</label>
+        <input asp-for="Input.Email" class="form-control" />
+        <span asp-validation-for="Input.Email" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Input.Password" class="form-label">Şifre</label>
+        <input asp-for="Input.Password" class="form-control" />
+        <span asp-validation-for="Input.Password" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Input.ConfirmPassword" class="form-label">Şifre (Tekrar)</label>
+        <input asp-for="Input.ConfirmPassword" class="form-control" />
+        <span asp-validation-for="Input.ConfirmPassword" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success w-100">
+        Kayıt Ol
+    </button>
+
+    <div class="text-center mt-3">
+        <a asp-page="./Login">Zaten hesabın var mı? Giriş Yap</a>
+    </div>
+</form>
